@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0f1014;
+  --foreground: #f5f1e6;
+  --brand-primary: #d89c3c;
+  --brand-secondary: #742a35;
+  --brand-surface: #161821;
+  --brand-muted: #2a2d3a;
+  --brand-highlight: rgba(216, 156, 60, 0.12);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-lato);
+  --font-serif: var(--font-serif);
+}
+
+body {
+  background:
+    radial-gradient(120% 120% at 10% 0%, rgba(116, 42, 53, 0.75), transparent 60%),
+    radial-gradient(120% 120% at 90% 0%, rgba(216, 156, 60, 0.45), transparent 65%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, sans-serif;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif), "Old Standard TT", Georgia, serif;
+  letter-spacing: 0.02em;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--brand-primary);
+}
